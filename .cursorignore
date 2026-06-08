@@ -1,0 +1,61 @@
+# Local environments and package caches
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Datasets and annotation payloads
+data/
+datasets/
+dataset/
+ActionGenome/
+action_genome/
+annotations/
+frames/
+videos/
+images/
+
+# Model artifacts and experiment outputs
+checkpoints/
+weights/
+models/
+runs/
+outputs/
+results/
+logs/
+wandb/
+tensorboard/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# Large media and archives
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webp
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Generated notebooks and system files
+.ipynb_checkpoints/
+.DS_Store
